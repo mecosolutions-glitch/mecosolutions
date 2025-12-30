@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meco Solutions</title>
+<link rel="stylesheet" href="style.css">
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #0f1020;
+      color: #fff;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: #0b0c1a;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: 700;
+    }
+
+    .logo span {
+      color: #6c63ff;
+    }
+
+    nav a {
+      margin: 0 15px;
+      font-weight: 500;
+      opacity: 0.9;
+    }
+
+    .btn {
+      padding: 12px 24px;
+      border-radius: 30px;
+      font-weight: 600;
+      display: inline-block;
+    }
+
+    .primary {
+      background: #6c63ff;
+      color: #fff;
+    }
+
+    .secondary {
+      border: 1px solid #6c63ff;
+      color: #6c63ff;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      padding: 80px 50px;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .tag {
+      color: #6c63ff;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    h1 {
+      font-size: 44px;
+      margin: 20px 0;
+      line-height: 1.2;
+    }
+
+    p {
+      opacity: 0.85;
+      line-height: 1.6;
+    }
+
+    .hero-btns {
+      margin-top: 30px;
+      display: flex;
+      gap: 20px;
+    }
+
+    .stats {
+      margin-top: 40px;
+      display: flex;
+      gap: 30px;
+    }
+
+    .stats div strong {
+      font-size: 24px;
+      display: block;
+    }
+
+    .hero img {
+      width: 100%;
+      border-radius: 20px;
+    }
+
+    section {
+      padding: 70px 50px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      background: #13142b;
+    }
+
+    .feature {
+      background: #1a1b3a;
+      padding: 25px;
+      border-radius: 15px;
+      text-align: center;
+      font-weight: 500;
+    }
+
+    .courses h2,
+    .pricing h2 {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .course-grid,
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .course-card,
+    .price-card {
+      background: #1a1b3a;
+      padding: 30px;
+      border-radius: 18px;
+    }
+
+    .course-card h3,
+    .price-card h3 {
+      margin-top: 0;
+    }
+
+    .course-card p {
+      margin-bottom: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #0b0c1a;
+      opacity: 0.7;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .hero-btns {
+        justify-content: center;
+      }
+      .stats {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">Meco <span>Solutions</span></div>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#courses">Courses</a>
+    <a href="#pricing">Programs</a>
+  </nav>
+
+  <!-- WHATSAPP CTA -->
+  <a
+    class="btn primary"
+    href="https://wa.me/2349024366783?text=Hello%20I%20want%20to%20apply%20for%20a%20program%20at%20Meco%20Solutions"
+    target="_blank"
+  >
+    Apply Now
+  </a>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <span class="tag">PREMIUM TECH EDUCATION</span>
+
+    <h1>
+      Build In-Demand Tech Skills <br>
+      & Secure Remote Opportunities
+    </h1>
+
+    <p>
+      Meco Solutions is a premium tech education and consulting brand helping ambitious individuals learn practical digital skills and position themselves for global opportunities.
+    </p>
+
+    <div class="hero-btns">
+      <a
+        class="btn primary"
+        href="https://wa.me/2349024366783?text=Hello%20I%20want%20to%20apply%20for%20a%20program%20at%20Meco%20Solutions"
+        target="_blank"
+      >
+        Apply for Program
+      </a>
+
+      <a href="#courses" class="btn secondary">Explore Courses</a>
+    </div>
+
+    <div class="stats">
+      <div><strong>500+</strong><span>Students Trained</span></div>
+      <div><strong>20+</strong><span>Tech Skills</span></div>
+      <div><strong>100%</strong><span>Remote-Ready</span></div>
+    </div>
+  </div>
+
+  <div>
+    <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e" alt="Tech Student">
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="features">
+  <div class="feature">💻 Tech Skill Training</div>
+  <div class="feature">📚 Beginner-Friendly Classes</div>
+  <div class="feature">🤝 Mentorship & Support</div>
+  <div class="feature">🚀 Remote Job Preparation</div>
+</section>
+
+<!-- COURSES -->
+<!-- COURSES -->
+<section id="courses" class="courses">
+  <h2>Popular Learning Paths</h2>
+
+  <div class="course-grid">
+
+    <div class="course-card">
+      <h3>UI/UX Design</h3>
+      <p>Figma, UX thinking & portfolio projects</p>
+      <a class="btn secondary" href="#">Apply</a>
+    </div>
+
+    <div class="course-card">
+      <h3>Web Development</h3>
+      <p>HTML, CSS, JavaScript & projects</p>
+      <a class="btn secondary" href="#">Apply</a>
+    </div>
+
+    <div class="course-card">
+      <h3>Graphic Design</h3>
+      <p>Branding, visuals & content design</p>
+      <a class="btn secondary" href="#">Apply</a>
+    </div>
+
+    <div class="course-card">
+      <h3>Project Management</h3>
+      <p>Planning, execution & leadership skills</p>
+      <a class="btn secondary" href="#">Apply</a>
+    </div>
+
+    <div class="course-card">
+      <h3>Software Engineering</h3>
+      <p>Programming, OOP & real-world projects</p>
+      <a class="btn secondary" href="#">Apply</a>
+    </div>
+
+    <div class="course-card">
+      <h3>Front-End Development</h3>
+      <p>React, CSS frameworks & responsive websites</p>
+      <a class="btn secondary" href="#">Apply</a>
+    </div>
+
+    <div class="course-card">
+      <h3>Data Analysis</h3>
+      <p>Excel, Python & data visualization</p>
+      <a class="btn secondary" href="#">Apply</a>
+    </div>
+
+    <div class="course-card">
+      <h3>Cybersecurity Basics</h3>
+      <p>Online safety, security & risk management</p>
+      <a class="btn secondary" href="#">Apply</a>
+    </div>
+
+    <div class="course-card">
+      <h3>Virtual Assistant</h3>
+      <p>Admin support & productivity tools</p>
+      <a class="btn secondary" href="#">Apply</a>
+    </div>
+
+    <div class="course-card">
+      <h3>Digital Marketing</h3>
+      <p>SEO, ads & content strategy</p>
+      <a class="btn secondary" href="#">Apply</a>
+    </div>
+
+    <div class="course-card">
+      <h3>Social Media Management</h3>
+      <p>Content planning & audience growth</p>
+      <a class="btn secondary" href="#">Apply</a>
+    </div>
+
+    <div class="course-card">
+      <h3>Canva Design</h3>
+      <p>Brand visuals & social media graphics</p>
+      <a class="btn secondary" href="#">Apply</a>
+    </div>
+
+    <div class="course-card">
+      <h3>Video Editing</h3>
+      <p>Premiere Pro & motion storytelling</p>
+      <a class="btn secondary" href="#">Apply</a>
+    </div>
+
+  </div>
+</section>
+<!-- PRICING -->
+<section id="pricing" class="pricing">
+  <h2>Programs & Investment</h2>
+
+  <div class="pricing-grid">
+    <div class="price-card">
+      <h3>Beginner Tech Program</h3>
+      <ul>
+        <li>Live Classes</li>
+        <li>Assignments & Projects</li>
+        <li>Community Support</li>
+      </ul>
+
+      <a
+        class="btn primary"
+        href="https://wa.me/2349024366783?text=Hello%20I%20want%20to%20join%20your%20Beginner%20Tech%20Program"
+        target="_blank"
+      >
+        Apply Now
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2025 Meco Solutions. All rights reserved.
+</footer>
+
+</body>
+</html>
